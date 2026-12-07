@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProfWear | Detalhes do Produto</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header id="cabecalho">
+    <a href="index.html" class="logo">ProfWear</a>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="#" id="carrinho" title="Carrinho">🛒</a>
+    </nav>
+  </header>
+
+  <main id="detalhes-produto">
+    <!-- Imagem do produto selecionado -->
+    <section id="produto-imagem">
+      <img src="img/produto1.jpg" alt="Imagem do produto selecionado">
+    </section>
+
+    <!-- Informações e compra -->
+    <section id="produto-info">
+      <h1 id="produto-nome">Nome do Produto</h1>
+
+      <p id="produto-descricao">Descrição do produto.</p>
+
+      <div id="opcoes">
+        <fieldset id="tamanhos">
+          <legend>Tamanho</legend>
+          <label><input type="radio" name="tamanho" value="P"> P</label>
+          <label><input type="radio" name="tamanho" value="M"> M</label>
+          <label><input type="radio" name="tamanho" value="G"> G</label>
+        </fieldset>
+
+        <fieldset id="cores">
+          <legend>Cor</legend>
+          <label><input type="radio" name="cor" value="branca"> Branca</label>
+          <label><input type="radio" name="cor" value="preta"> Preta</label>
+          <label><input type="radio" name="cor" value="azul"> Azul</label>
+        </fieldset>
+      </div>
+
+      <div id="compra">
+        <p id="produto-preco">R$ 00,00</p>
+        <button type="button" id="btn-adicionar">Adicionar ao carrinho</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer id="rodape">
+    <p>ProfWear | Projeto de site comercial | IFRN</p>
+  </footer>
+
+  <!-- <script src="js/script.js"></script> -->
+</body>
+</html>
