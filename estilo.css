@@ -313,3 +313,44 @@ main {
     width: 100%;
   }
 }
+
+/* ===== Refinamento visual ProfWear ===== */
+body { background-color: #faf8f5; color: #24201e; }
+#cabecalho { background-color: #fff; border-bottom: 1px solid #e9e1da; }
+#cabecalho .logo { display: flex; align-items: center; gap: 5px; color: #33251e; }
+#cabecalho .logo img { width: 48px; height: 48px; object-fit: contain; }
+#cabecalho nav a:hover { color: #915b32; }
+#banner img, #destaques img { width: 100%; height: auto; border-radius: 10px; }
+#destaques a { width: 100%; }
+.titulo-secao { margin-top: 30px; font-size: 24px; }
+#produtos-destaque { margin-top: 15px; }
+#produtos-destaque a, .produto { background: #fff; border: 1px solid #e9e1da; border-radius: 10px; overflow: hidden; }
+#produtos-destaque img, .produto img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: contain; }
+#produtos-destaque span { display: block; padding: 12px; text-align: center; font-weight: bold; }
+.ver-colecao { display: block; width: fit-content; margin: 20px auto; padding: 12px 24px; background: #33251e; color: #fff; border-radius: 6px; }
+#sobre { margin-top: 32px; }
+#sobre .descricao { background: #eee5dc; border-radius: 10px; }
+.categoria { background: transparent; padding: 15px 0 25px; }
+.categoria h2 { font-size: 23px; font-weight: bold; margin-bottom: 15px; }
+.produto h3 { padding: 4px 8px; font-weight: bold; }
+.produto .preco { padding: 0 8px 14px; color: #754926; font-weight: bold; }
+#produto-imagem img { height: auto; aspect-ratio: 1 / 1; object-fit: contain; border-radius: 10px; }
+#produto-nome, #produto-descricao, #opcoes fieldset, #produto-preco { background: #fff; border: 1px solid #e9e1da; }
+#produto-nome { text-align: left; }
+#btn-adicionar { background: #654633; }
+#btn-adicionar:hover { background: #3d291f; }
+#rodape { background: #211a16; color: #fff; }
+@media (max-width: 800px) {
+  #produtos-destaque { flex-direction: row; gap: 10px; }
+  #produtos-destaque a { min-width: 0; }
+  #produtos-destaque span { font-size: 12px; padding: 6px; }
+  #cabecalho nav { gap: 12px; }
+  #cabecalho .logo { font-size: 19px; }
+  #cabecalho .logo img { width: 32px; height: 32px; }
+  .lista-produtos { gap: 10px; }
+}
+@media (max-width: 400px) {
+  #cabecalho { padding: 10px; flex-wrap: wrap; gap: 8px; }
+  #compra { flex-wrap: wrap; }
+  main { padding: 12px; }
+}
